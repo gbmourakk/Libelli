@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>LIBELLI - Gerenciar Resumos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Gerenciador de Resumos com IA</h2>
+        
+        <form id="form-resumo">
+            <input type="hidden" id="resumo-id">
+            <input type="text" id="titulo" placeholder="Título do Resumo" required>
+            <textarea id="conteudo" placeholder="Conteúdo do resumo ou prompt da IA" required></textarea>
+            <input type="number" id="materia-id" placeholder="ID da Matéria" required>
+            <button type="submit" id="btn-salvar">Salvar Resumo</button>
+        </form>
+
+        <hr>
+
+        <h3>Seus Resumos</h3>
+        <div id="lista-resumos"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
